@@ -1,4 +1,4 @@
-# Spark - Free Bootstrap 5 & HTML Admin Dashboard Template
+# ShopFlow - Free Bootstrap 5 & HTML Admin Dashboard Template
 
 ## Preview
  - [Demo](https://themewagon.github.io/spark-admin/)
