@@ -1,0 +1,95 @@
+/* Load AFTER main.css. Only affects screens 991px wide and below. */
+
+@media (max-width: 991.98px) {
+  /* Let the form grow with its content and stack in one column */
+  .white {
+    height: auto;
+    gap: 16px;
+  }
+  .white .left {
+    height: auto;
+    flex-wrap: nowrap;
+    gap: 16px;
+    padding: 16px;
+  }
+  .white .box,
+  .white .right {
+    width: 100%;
+    height: auto;
+  }
+  .white .box {
+    padding: 16px;
+  }
+  .white .box .box {
+    padding: 16px 0 0;
+  }
+
+  /* Full-width fields (!important beats your ID and inline styles) */
+  .white .box input:not([type="file"]),
+  .white .box select {
+    width: 100% !important;
+    height: 48px !important;
+    font-size: 16px; /* stops iPhone zooming in on tap */
+  }
+
+  .image-upload {
+    margin-top: 16px;
+  }
+
+  /* Add Product button */
+  .white .buttoncentre {
+    margin-top: 0;
+    height: auto;
+    padding: 16px;
+    justify-content: center;
+  }
+  .buttoncentre .btn {
+    width: 100%;
+    padding: 0;
+  }
+  .buttoncentre #submit button {
+    width: 100%;
+    height: 48px;
+    margin-top: 0;
+  }
+
+  .sidebar-wrapper {
+    height: 100dvh;
+    overflow-y: auto;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-wrapper {
+    padding: 1rem;
+  }
+  .main-wrapper .navbar-custom {
+    margin: -1rem -1rem 1rem;
+    padding: 0.75rem 1rem;
+  }
+  .navbar-actions {
+    margin-left: auto;
+    gap: 0.4rem;
+  }
+  .page-header {
+    margin-bottom: 1rem;
+  }
+  .page-title {
+    font-size: 1.4rem;
+  }
+  .white .left {
+    padding: 8px;
+  }
+  .dropdown-menu-notification {
+    width: min(320px, 90vw);
+  }
+}
+
+@media (max-width: 400px) {
+  .btn-quick-action span {
+    display: none; /* keeps just the + icon so the top bar fits */
+  }
+  .navbar-left {
+    gap: 0.25rem;
+  }
+}
